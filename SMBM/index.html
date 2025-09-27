@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sacrifice Must Be Made — Div Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!--
+  <div id="home-page">
+    <div>Start Game</div>
+    <div id="nickname-div">
+      <form>
+        <p>Enter Your Nickname:</p>
+        <input type="text" id="nickname">
+        <button onclick="handleStart()"> Start Game</button>
+      </form>
+    </div>
+  </div>
+-->
+  <div id="uiTop">
+    <div id="levelLabel">Level: <span id="levelNum">1</span></div>
+    <div id="healthWrap">
+      <div id="healthText">Health</div>
+      <div id="healthBar">
+        <div id="healthFill"></div>
+      </div>
+      <div id="healthPerc">100%</div>
+    </div>
+    <div id="weaponBar">
+      <div class="weapon-slot" id="slot-0"></div>
+      <div class="weapon-slot" id="slot-1"></div>
+      <div class="weapon-slot" id="slot-2"></div>
+      <div class="weapon-slot" id="slot-3"></div>
+    </div>
+    <div id="keyIndicator">Key: <span id="hasKey">No</span></div>
+  </div>
+
+  <div id="gameArea">
+    <div id="player">
+    </div>
+    <div id="door" class="door closed"></div>
+    <div id="key" class="pickup">🔑</div>
+    <div id="weap-drop-area"></div>
+    <!-- walls are added by CSS static elements (for simplicity) -->
+  </div>
+
+  <div id="bottomInfo">Move: WASD / Arrows — Shoot: Space — Switch weapon: G or click icon — Double-tap arrow to change facing</div>
+
+  <script src="game.js"></script>
+</body>
+</html>
